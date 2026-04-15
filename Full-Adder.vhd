@@ -3,13 +3,13 @@ use ieee.std_logic_1164.all;
 
 entity full_adder is 
     port (
-        a, b, cin : in std_logic;
-        sum, cout : out std_logic
+        A, B, Cin : in std_logic;
+        S, Cout : out std_logic
     );
 end full_adder;
 
-architecture rtl of full_adder is
+architecture logic of full_adder is
 begin
-    sum <= a xor b xor cin;
-    cout <= (cin and (a xor b)) or (a and b);
-end rtl;
+    S <= A xor B xor Cin;
+    Cout <= (Cin and (A xor B)) or (A and B);
+end logic;
